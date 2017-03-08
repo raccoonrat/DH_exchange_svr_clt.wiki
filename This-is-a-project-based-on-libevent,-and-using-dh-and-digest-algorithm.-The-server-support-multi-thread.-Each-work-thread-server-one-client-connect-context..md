@@ -1,0 +1,1 @@
+This is a project based on libevent, and using dh and digest algorithm. The server support multi-thread. Each work thread server one client connect context.
